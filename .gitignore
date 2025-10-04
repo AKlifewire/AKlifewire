@@ -1,0 +1,22 @@
+# KiCAD backup files
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*.kicad_prl
+*-cache.lib
+*-rescue.lib
+*-rescue.dcm
+fp-info-cache
+~*.lck
+
+# Backup directories
+*-backups/
+
+# Generated files
+*.net
+*.csv
+report.txt
+
+# OS files
+.DS_Store
+Thumbs.db
+*.tmp
