@@ -1,4 +1,6 @@
-# SmartHome IoT System
+# Hardware Projects
+
+## SmartHome IoT System
 
 ESP32-based home automation system with comprehensive I/O and communication modules.
 
