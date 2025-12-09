@@ -1,9 +1,0 @@
-ESP32 SmartHomeHub Firmware v1.5.0
-Built: 2025-08-10 00:51:52
-Device Type: SmartHomeHub
-Features:
-- WiFi connectivity
-- AWS IoT integration
-- 4-channel relay control
-- MQTT communication
-- OTA updates
